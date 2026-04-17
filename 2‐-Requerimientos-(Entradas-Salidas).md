@@ -8,7 +8,7 @@
 6. El sistema debe permitir mostrar qué entrenador está asignado a cada usuario.
 7. El sistema debe permitir buscar usuarios, entrenadores y rutinas por su nombre
 
-#Requerimientos no Funcionales:
+# Requerimientos no Funcionales:
 
 1. La interfaz debe ser de línea de comandos (consola), clara y amigable.
 2. El código debe estar estructurado siguiendo principios SOLID.
