@@ -1,0 +1,17 @@
+# Contexto
+Registro y Asignación de Usuario con Entrenador y Rutina
+Un administrador del gimnasio registra un nuevo usuario, crea una rutina con
+sus respectivos ejercicios y la asigna al usuario así como al entrenador. Al final,
+se imprime un resumen de asignaciones para verificar el proceso.
+
+# Actores
+* Administrador del gimnasio: Gestiona usuarios, entrenadores y rutinas.
+* Entrenador: Tiene un registro y una especialidad (cardio, fuerza, etc.), puede tener
+* usuarios asignados.
+
+* Usuario del gimnasio: Persona registrada que sigue una rutina personalizada.
+
+# Objetivos
+
+* Registro y consulta de usuarios, entrenadores y rutinas
+* Asignacion personalizada de rutinas y entrenadores
